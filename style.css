@@ -1,0 +1,97 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#090909,#1a001a,#300033);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+.loading{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:32px;
+animation:fadeOut 3s forwards;
+background:black;
+}
+
+.hero{
+display:none;
+height:100vh;
+padding-top:120px;
+}
+
+.hero h1{
+font-size:55px;
+color:#ff4fa3;
+margin-bottom:15px;
+}
+
+.hero h2{
+font-size:35px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+width:80%;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+button{
+margin-top:40px;
+padding:18px 45px;
+border:none;
+border-radius:50px;
+background:#ff2d75;
+color:white;
+font-size:22px;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.08);
+background:#ff5fa0;
+box-shadow:0 0 30px #ff5fa0;
+}
+
+@keyframes fadeOut{
+0%{opacity:1;}
+90%{opacity:1;}
+100%{
+opacity:0;
+display:none;
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero h2{
+font-size:25px;
+}
+
+.hero p{
+font-size:18px;
+width:90%;
+}
+
+button{
+font-size:18px;
+padding:15px 35px;
+}
+
+}
